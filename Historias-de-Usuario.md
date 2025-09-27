@@ -39,10 +39,10 @@ HU-10: Como consumidor, quiero retirar mi pedido confirmando a través de un PIN
 * CA1: Dado un consumidor que haya comprado, cuando haya recibido la confirmación de compra, entonces se le mostrará un PIN con el que podrá retirar.
 * CA2: Dado un consumidor que haya comprado, cuando haya recibido la confirmación de compra, entonces recibirá un correo con el PIN para retirar.
 
-HU-11: Como consumidor, quiero pagar mediane mi tarjeta de credito/debito para hacer el proceso mucho mas agil y rapido
+HU-11: Como consumidor, quiero pagar mediane mi tarjeta de credito/debito para hacer el proceso mucho mas agil y rapido.
 * CA1: Dado un consumidor, cuando vaya a pagar, entonces le saldra la opción de poder pagar con tarjeta de credito/debito
 * CA2: Dado un consumidor, cuando coloque la opción de pagar con tarjeta, entonces se le pedirán los datos de la tarjeta requeridos.
 
-HU.12: Como consumidor, quiero cancelar un lote comprado, para tener oportunidad de arrepentirme.
+HU-12: Como consumidor, quiero cancelar un lote comprado, para tener oportunidad de arrepentirme.
 * CA1: Dado un consumidor que haya comprado y aún no retira, cuando vaya al detalle de la compra, entonces aparecerá un botón de "Cancelar Pedido"
 * CA2: Dado un consumidor que haya comprado y aún no retira, cuando presione el botón "Cancelar Pedido" y confirme esta acción, entonces se le devolverá el 60% de su dinero y el producto aparecerá como disponible nuevamente.
