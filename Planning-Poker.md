@@ -2,25 +2,37 @@
 
 # Medición de Historias de Usuario
 HU-1 : Como comerciante quiero publicar remates de comida cercanas a su fecha de vencimiento para evitar que se boten.
+* Resultado: 2 SP
 
 HU-2: Yo como consumidor quiero poder recibir una notificación sobre productos en oferta para poder comprarlos al mejor precio posible.
+* Resultado: 2 SP
 
 HU-3: Como consumidor quiero visualizar la cantidad de kg rescatados para tener una perspectiva más clara de mis compras.
+* Resultado: 1 SP
 
 HU-4: Como consumidor, quiero ver el estado en que se encuentra cada lote para saber si éste se encuentra disponible y cuanto tiempo tengo para reservarlo.
+* Resultado: 3 SP
 
 HU-5: Como consumidor quiero reservar lotes/remates de comida para aprovechar las ofertas existentes.
+* Resultado: 2 SP
 
 HU-6: Como consumidor, quiero retirar los lotes comprados, para disminuir la huella de carbono.
+* Resultado: 1 SP
 
 HU-7: Como consumidor, quiero poder buscar y filtrar productos, para encontrar rapidamente lo que necesito.
+* Resultado: 5 SP
 
 HU-8: Como comerciante quiero cambiar el estado de mis productos para mantener a mis clientes informados.
+* Resultado: 2 SP
 
 HU-9: Como consumidor, quiero recibr recomendaciones de productos personalizadas en base a mis preferencias para encontrar ofertar de productos que sean de mis gustos.
+* Resultado: 8 SP
 
 HU-10: Como consumidor, quiero retirar mi pedido confirmando a través de un PIN, para evitar fraudes.
+* Resultado: 1 SP
 
 HU-11: Como consumidor, quiero pagar mediane mi tarjeta de credito/debito para hacer el proceso mucho mas agil y rapido.
+* Resultado: 5 SP
 
 HU.12: Como consumidor, quiero cancelar un lote comprado, para tener oportunidad de arrepentirme.
+* Resultado: 5 SP
