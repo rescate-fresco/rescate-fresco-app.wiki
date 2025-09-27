@@ -31,7 +31,7 @@ HU-8: Como comerciante quiero cambiar el estado de mis productos para mantener a
 * CA1: Dado un comerciante que tenga productos subidos, cuando ingrese a sus detalles, entonces podrá seleccionar el estado en el que se encuentra.
 * CA2: Dado un comerciante que haya seleccionado un estado, cuando confirme la modificación, entonces se actualizará el estado del producto.
 
-HU-9: Como consumidor, quiero recibr recomendaciones de productos personalizadas en base a mis preferencias para encontrar ofertar de productos que sean de mis gustos.
+HU-9: Como consumidor, quiero recibir recomendaciones de productos personalizadas en base a mis preferencias para encontrar ofertar de productos que sean de mis gustos.
 * CA1: Dado un consumidor que tiene cierto tipo de preferencias, cuando vaya a la seccion de recomendaciones, entonces el sistema debe agregar todos los productos que coincidan con esas preferencias.
 * CA2: Dado un consumidor que tiene cierto tipo de preferencias, cuando vaya a la seccion de recomendaciones, entonces el sistema debe mostrar de forma descendente los productos que tengan mayor coincidencia con las preferencias del  consumidor.
 
