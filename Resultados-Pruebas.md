@@ -18,4 +18,4 @@ Gráfico resultante:
 
 <img width="548" height="292" alt="Response Time Graph Lotes" src="https://github.com/user-attachments/assets/9a588eaf-19aa-4442-8e1a-f72396a83cb2" />
 
-conclusión: se mantiene estable durante todo toda la duración de la prueba
+Conclusión: se mantiene estable durante todo toda la duración de la prueba
