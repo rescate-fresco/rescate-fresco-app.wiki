@@ -17,4 +17,21 @@ El entorno de pruebas cuenta con la integración de Sentry, una plataforma de mo
 4. Propósito del entorno:
 Este entorno permite registrar automáticamente los errores que se produzcan durante la ejecución del sistema, mostrando trazas detalladas, contexto del error y métricas de rendimiento en el panel de Sentry.
 
-## ⚔️ Entorno de Pruebas – Cypress
+## ⚔️ Entorno de Pruebas – JMeter
+El entorno de pruebas utiliza Apache JMeter, una aplicación de código abierto escrita en Java, diseñada para cargar, medir y analizar el rendimiento funcional de diferentes tipos de servicios y protocolos, siendo ideal para pruebas de carga y rendimiento de la arquitectura Sentry.
+
+### Configuración del entorno
+
+1. Requisitos de Software y Plataforma:
+* JMeter requiere tener Java instalado para poder ejecutarse.
+* Es necesaria la instalación de una versión estable de [Apache JMeter](https://jmeter.apache.org/download_jmeter.cgi).
+
+2. Plan de Pruebas:
+* Se ha definido y creado un Plan de Pruebas (Test Plan).
+* Este plan se encuentra guardado con el nombre plan_de_carga.jmx.
+* El archivo de plan de pruebas está ubicado en la carpeta tests/jmeter/.
+
+3. Protocolo de Ejecución de Pruebas:
+* Apertura del Plan: En la aplicación Apache JMeter, se debe abrir el archivo plan_de_carga.jmx.
+* Ejecución: A partir de este archivo, se puede ejecutar el escenario de carga completo.
+* Resultados: Una vez finalizada la prueba, los resultados de carga se guardarán en la carpeta tests/jmeter/reports/.
