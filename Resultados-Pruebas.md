@@ -30,3 +30,64 @@ Gráfico resultante:
 
 Conclusión: se mantiene estable durante todo toda la duración de la prueba, salvo algunas pequeñas acumulaciones.
 
+# Pytest 
+## Reporte de pruebas de Login - Registro a API
+* **Total de Pruebas Ejecutadas:** 28
+* **✅ Pasaron:** 17
+* **❌ Fallaron:** 11
+* **Reporte Detallado:** Puedes ver el informe en `report.html`.
+
+### Objetivo y Detalles
+### # Registro
+Las pruebas para el endpoint de **Registro** (`/api/auth/register`) fueron diseñadas para verificar la robustez del proceso de creación de nuevos usuarios. El objetivo era confirmar no solo el flujo exitoso, sino también la capacidad del backend para manejar y rechazar datos inválidos. Se cubrieron escenarios de validación de campos (formato de email, contraseñas débiles), manejo de datos duplicados (email ya existente), seguridad (prevención de XSS y SQLi) y comportamiento bajo condiciones de concurrencia.
+
+### # Login
+La suite de pruebas para el endpoint de **Login** (`/api/auth/login`) se enfocó en validar el mecanismo de autenticación. El alcance incluyó la verificación del acceso con credenciales correctas y el rechazo adecuado de intentos inválidos. Se pusieron a prueba aspectos críticos de seguridad, como la protección contra ataques de fuerza bruta (`rate limiting`), inyección SQL y el manejo de peticiones con payloads excesivamente grandes que podrían llevar a una denegación de servicio (DoS).
+
+* **Total:** 16 pruebas
+* **Resultados:** 9 ✅ PASSED, 7 ❌ FAILED
+
+---
+
+#### Fallas Críticas (Bugs Encontrados)
+* **`test_registro_nombre_usuario_largo`**: Un `nombre_usuario` demasiado largo causa un error **`500 Internal Server Error`** en lugar de un `400 Bad Request`. Indica una falta de validación de longitud y un mal manejo de excepciones en el backend.
+* **`test_registro_concurrente_mismo_email`**: Se detectó una **race condition**. Peticiones simultáneas con el mismo email no devuelven un error `409 Conflict` de manera consistente, lo que podría permitir la creación de cuentas duplicadas.
+* **`test_registro_falla_con_email_invalido`**: La API **acepta emails con formato inválido** (ej. "email-invalido") y crea el usuario, devolviendo un `201 Created` en lugar de un `400`.
+* **`test_registro_email_con_espacios`**: La API **acepta emails con espacios** al principio o al final, creando usuarios que luego no podrán iniciar sesión.
+* **`test_registro_email_case_insensitive`**: Permite crear `usuario@test.com` y `Usuario@test.com` como dos cuentas separadas, lo que es un bug. No devuelve `409` como se esperaba.
+* **`test_registro_contrasena_muy_larga`**: La API **acepta contraseñas de más de 10,000 caracteres**, lo que representa un riesgo de DoS.
+* **`test_registro_caracteres_especiales_nombre`**: La API **acepta scripts en el nombre de usuario**, lo que representa un riesgo de XSS si el dato se renderiza sin escapar en el frontend.
+
+#### Puntos Positivos 
+* ✅ El registro exitoso funciona y devuelve un `201` con el `id_usuario`.
+* ✅ Rechaza correctamente emails duplicados (en condiciones no concurrentes) con un `409`.
+* ✅ Valida la ausencia de campos requeridos y rechaza campos enviados con strings vacíos con un `400`.
+* ✅ Mitiga la inyección SQL en el campo de email.
+* ✅ Valida correctamente los roles inválidos.
+* ✅ Ignora campos extra enviados en el payload.
+* ✅ Soporta caracteres unicode y emojis en los campos de texto.
+
+---
+
+### # Login (`/api/auth/login`)
+
+* **Total:** 12 pruebas
+* **Resultados:** 8 ✅ PASSED, 4 ❌ FAILED
+
+#### Fallas y Vulnerabilidades Encontradas
+* **`test_login_email_con_espacios`**: No limpia (`trim`) los espacios del email antes de procesarlo, lo que causa un fallo de login (`401`) para usuarios que podrían haber sido creados con espacios.
+* **`test_login_email_case_insensitive`**: El email es sensible a mayúsculas, causando fallos de login innecesarios para los usuarios.
+* ⚠️ **`test_login_multiples_intentos_fallidos` (VULNERABILIDAD):** No hay `rate limiting`. Múltiples intentos fallidos no bloquean al usuario ni devuelven un `429 Too Many Requests`, abriendo la puerta a ataques de fuerza bruta.
+* ⚠️ **`test_login_payload_muy_grande` (VULNERABILIDAD):** Procesa peticiones enormes (100k+ caracteres) antes de fallar, consumiendo recursos. Debería rechazar la petición inmediatamente con un `413 Payload Too Large`.
+
+#### Puntos Positivos 
+* ✅ El login exitoso funciona y devuelve un `200` con un token/datos de usuario.
+* ✅ Rechaza correctamente contraseñas incorrectas y usuarios inexistentes (`401`).
+* ✅ Rechaza peticiones sin credenciales (`400`).
+* ✅ No limpia espacios en la contraseña (comportamiento correcto).
+* ✅ Mitiga la inyección SQL.
+* ✅ El token JWT generado tiene una fecha de expiración.
+* ✅ Soporta caracteres unicode en las contraseñas.
+
+---
+
