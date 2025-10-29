@@ -1,5 +1,5 @@
 ## Arreglar registros de email no son válidos
-* email sólo con números y sin @
+* email sólo con números y sin @ ✅
 * email con espacio
 * dos email iguales (uno con mayúsculas y otro sin maypusculas)
 
