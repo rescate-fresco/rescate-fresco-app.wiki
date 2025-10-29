@@ -6,7 +6,7 @@
 ## Largo del registro de ususario
 * ✅ Acepta registro con nombres demasiado largos (ingresar un límite)
 * ✅ Acepta registro con contraseña demasiado largos (ingresar un límite)
-* Acepta nombre de usuario con scripts
+* ✅ Acepta email de usuario con scripts
 * Acepta registros mpultipes del mismo correo al mismo tiempo
 
 ## Login
