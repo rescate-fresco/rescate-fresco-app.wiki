@@ -6,3 +6,4 @@ Benvenid@ a rescate-fresco-app wiki!
 * [👤Historias de Usuario](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Historias-de-Usuario) → registro de las historias de usuario junto a sus casos de aceptación.
 * [📋Planning Poker](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Planning-Poker) → mediciones realizadas alas historias de usuario, basadas en una matriz de puntos de historia.
 * [🏆Resultados Pruebas](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Resultados-Pruebas) → evidencia, resultados y conclusiones de las pruebas realizadas
+* [👾Arreglos Fixes](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Arreglos-Primer-Fix)
