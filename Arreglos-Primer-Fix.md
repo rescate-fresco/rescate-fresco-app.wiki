@@ -10,6 +10,6 @@
 * Acepta registros mpultipes del mismo correo al mismo tiempo
 
 ## Login
-* No limpia espacios en blanco
+* ✅ No limpia espacios en blanco
 * Intentar inicio de seisón infinitas veces
 * Acepta contraseñas demasiado largas
