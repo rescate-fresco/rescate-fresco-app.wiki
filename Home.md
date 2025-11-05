@@ -10,8 +10,8 @@ Benvenid@ a rescate-fresco-app wiki!
 
 📋 [Planning Poker](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Planning-Poker) → mediciones realizadas alas historias de usuario, basadas en una matriz de puntos de historia.
 
-🏆 [Resultados Pruebas](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Resultados-Pruebas) → evidencia, resultados y conclusiones de las pruebas realizadas
+🏆 [Resultados Pruebas](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Resultados-Pruebas) → evidencia, resultados y conclusiones de las pruebas realizadas.
 
-👾 [Arreglos Fixes](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Arreglos-Primer-Fix) → la razón de por que fallaron nuestras pruebas realizadas
+👾 [Arreglos Fixes](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Arreglos-Primer-Fix) → la razón de por que fallaron nuestras pruebas realizadas.
 
-☁️ [AWS]()
+☁️ [AWS](https://github.com/rescate-fresco/rescate-fresco-app/wiki/AWS) → conexión a la nube y detalles.
