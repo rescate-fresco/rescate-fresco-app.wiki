@@ -16,4 +16,4 @@ Benvenid@ a rescate-fresco-app wiki!
 
 ☁️ [AWS](https://github.com/rescate-fresco/rescate-fresco-app/wiki/AWS) → conexión a la nube y detalles.
 
-💼 [Jira]() → avances por sprint (línea de tiempo).
+💼 [Jira](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Jira) → avances por sprint (línea de tiempo).
