@@ -15,3 +15,5 @@ Benvenid@ a rescate-fresco-app wiki!
 👾 [Arreglos Fixes](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Arreglos-Primer-Fix) → la razón de por que fallaron nuestras pruebas realizadas.
 
 ☁️ [AWS](https://github.com/rescate-fresco/rescate-fresco-app/wiki/AWS) → conexión a la nube y detalles.
+
+💼 [Jira]() → avances por sprint (línea de tiempo).
