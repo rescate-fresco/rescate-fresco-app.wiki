@@ -1,5 +1,6 @@
 # JMeter
 
+## Sprint 1
 Prueba 1: 150 peticiones POST de login en un intervalo de 10 segundos.
 
 Resultado: todas las peticiones código de respuesta 200 / OK.
@@ -29,6 +30,19 @@ Gráfico resultante:
 <img width="548" height="292" alt="Response Time Graph Buscar" src="https://github.com/user-attachments/assets/87ac4b1a-f53c-4a7c-a15c-91f99b3dc578" />
 
 Conclusión: se mantiene estable durante todo toda la duración de la prueba, salvo algunas pequeñas acumulaciones.
+
+## Sprint 2
+
+**Prueba 1:** Prueba de Carga del Endpoint de Registro
+
+**Descripción:** Simulación de 500 usuarios registrados simultáneamente (POST /api/auth/register) en un intervalo de 10 segundos.
+
+**Resultado:** Todas las peticiones con código de respuesta 200 / OK. El 100% de las 500 peticiones fueron procesadas exitosamente
+
+### Gráfico resultante:
+<img width="548" height="292" alt="Response Time Graph" src="https://github.com/user-attachments/assets/5efe4d2d-346d-4e9e-9b7f-8c421b7b7d50" />
+
+**Análisis y Conclusiones:** Aunque el servidor no colapsó y procesó todas las 500 solicitudes, su rendimiento se degrado severamente bajo esta carga. Se observa una tendencia de subida lineal, lo que significa que el tiempo de respuesta inicial fue de ~4 segundos pero aumentó constantemente a más de 30 segundos para las últimas peticiones. Esto indica que las solicitudes se están encolando. 
 
 # Pytest 
 ## Reporte de pruebas de Login - Registro a API
