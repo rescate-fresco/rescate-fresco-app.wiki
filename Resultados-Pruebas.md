@@ -39,10 +39,12 @@ Conclusión: se mantiene estable durante todo toda la duración de la prueba, sa
 
 **Resultado:** Todas las peticiones con código de respuesta 200 / OK. El 100% de las 500 peticiones fueron procesadas exitosamente
 
-### Gráfico resultante:
+#### **Gráfico resultante**:
 <img width="548" height="292" alt="Response Time Graph" src="https://github.com/user-attachments/assets/5efe4d2d-346d-4e9e-9b7f-8c421b7b7d50" />
 
 **Análisis y Conclusiones:** Aunque el servidor no colapsó y procesó todas las 500 solicitudes, su rendimiento se degrado severamente bajo esta carga. Se observa una tendencia de subida lineal, lo que significa que el tiempo de respuesta inicial fue de ~4 segundos pero aumentó constantemente a más de 30 segundos para las últimas peticiones. Esto indica que las solicitudes se están encolando. 
+---
+**Prueba 2:**
 
 # Pytest 
 ## Reporte de pruebas de Login - Registro a API
