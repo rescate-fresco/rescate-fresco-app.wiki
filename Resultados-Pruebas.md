@@ -46,7 +46,19 @@ Conclusión: se mantiene estable durante todo toda la duración de la prueba, sa
 
 ---
 
-**Prueba 2:**
+**Prueba 2:** Prueba de Carga del Endpoint de Crear Tienda
+
+**Descripción:** Simulación de 500 usuarios (existentes en la BD) creando una tienda simultáneamente (POST /api/auth/tiendas) en un intervalo de 10 segundos.
+
+**Resultado:** El Summary Report (no mostrado) indicó 500 peticiones con un 0.20% de error (1 fallo de 500). 99.8% de las peticiones fueron procesadas exitosamente.
+
+### Gráfico resultante
+<img width="548" height="292" alt="image" src="https://github.com/user-attachments/assets/beac76c9-73ab-4ef1-bc9a-fde32c9431f9" />
+
+**Análisis y Conclusiones:** Hay una clara saturación del servidor al manejar operaciones de escritura (INSERT/UPDATE) en la base de datos bajo carga. Se observa una degradación severa del rendimiento: los primeros usuarios experimentaron un tiempo de respuesta ya elevado, de ~6,000 ms, y la línea sube indicando que las peticiones se están encolando. El servidor alcanza su capacidad máxima de procesamiento a los 6 segundos de la prueba, momento en el que el tiempo de respuesta se estabiliza en un límite de un máximo de ~18,500 ms demostrando que el sistema ha llegado a su límite de capacidad.
+
+---
+
 
 # Pytest 
 ## Reporte de pruebas de Login - Registro a API
