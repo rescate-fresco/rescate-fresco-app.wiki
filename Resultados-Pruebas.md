@@ -50,7 +50,7 @@ Conclusión: se mantiene estable durante todo toda la duración de la prueba, sa
 
 **Descripción:** Simulación de 500 usuarios (existentes en la BD) creando una tienda simultáneamente (POST /api/auth/tiendas) en un intervalo de 10 segundos.
 
-**Resultado:** El Summary Report (no mostrado) indicó 500 peticiones con un 0.20% de error (1 fallo de 500). 99.8% de las peticiones fueron procesadas exitosamente.
+**Resultado:** El Summary Report indicó 500 peticiones con un 0.20% de error (1 fallo de 500). 99.8% de las peticiones fueron procesadas exitosamente.
 
 ### Gráfico resultante
 <img width="548" height="292" alt="image" src="https://github.com/user-attachments/assets/beac76c9-73ab-4ef1-bc9a-fde32c9431f9" />
@@ -58,6 +58,18 @@ Conclusión: se mantiene estable durante todo toda la duración de la prueba, sa
 **Análisis y Conclusiones:** Hay una clara saturación del servidor al manejar operaciones de escritura (INSERT/UPDATE) en la base de datos bajo carga. Se observa una degradación severa del rendimiento: los primeros usuarios experimentaron un tiempo de respuesta ya elevado, de ~6,000 ms, y la línea sube indicando que las peticiones se están encolando. El servidor alcanza su capacidad máxima de procesamiento a los 6 segundos de la prueba, momento en el que el tiempo de respuesta se estabiliza en un límite de un máximo de ~18,500 ms demostrando que el sistema ha llegado a su límite de capacidad.
 
 ---
+
+**Prueba 3:** Prueba de Carga del Endpoint de Crear Producto (con imagenes)
+
+**Descripción:** Simulación de 500 usuarios (existentes en la BD) creando un producto simultáneamente (POST /api/lotes) en un intervalo de 10 segundos.
+
+**Resultado:** Simulación de 500 usuarios registrados simultáneamente (POST /api/auth/register) en un intervalo de 10 segundos.
+
+### Gráfico resultante
+<img width="548" height="292" alt="image" src="https://github.com/user-attachments/assets/433bd927-9309-4f4b-a8d7-a2df06fef457" />
+
+
+**Análisis y Conclusiones:** Este gráfico muestra un diagnóstico de colapso total del rendimiento del servidor. A pesar de ser una prueba aislada, la operación de crear un producto con subida de imagen es tan pesada que 500 peticiones simultáneas son suficientes para saturar el sistema por completo. El tiempo de respuesta inicial ya es alto, empezando en ~6,000 ms, donde la línea sube de forma agresiva y constante alcanzando los 90,000 ms en tan solo 5 segundos. A las 13:40:57, el sistema colapsa ya que hay un aumento de respuesta de ~160,000 ms a casi 300,000 ms en solo 2 segundos.
 
 
 # Pytest 
