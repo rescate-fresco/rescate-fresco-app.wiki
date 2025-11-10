@@ -1,6 +1,8 @@
 Primero se creó el servidor EC2 en aws
 
-Se instaló PuTTY para la conexión con la
+Se instaló PuTTY para gestionar Jenkins
+
+Se instaló en la temrinal npm y Node.js
 
 Primer Pipeline de prueba conexión con slack:
 ```bash
