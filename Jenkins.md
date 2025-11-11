@@ -50,9 +50,9 @@ pipeline {
 pipeline {
     agent any
     enviroment {
-    GITHUB_REPO = 'https://github.com/TU_USUARIO/rescate-fresco.git'
-    BACKEND_DIR = 'project/backend'
-    FRONTEND_DIR = 'project/frontend'
+        GITHUB_REPO = 'https://github.com/TU_USUARIO/rescate-fresco.git'
+        BACKEND_DIR = 'project/backend'
+        FRONTEND_DIR = 'project/frontend'
     }
     stages {
         stage('Clonar repositorio') {
