@@ -45,31 +45,48 @@ pipeline {
 ```
 <img width="779" height="218" alt="image" src="https://github.com/user-attachments/assets/35d8c7d5-4f98-405b-a4e2-9dd150ebf74f" />
 
-## Pipeline de prueba instalar dependencias:
-```bash
-```
-
-## Pipeline de test:
+## Pipeline Principal:
 ```bash
 pipeline {
     agent any
+    enviroment {
+    GITHUB_REPO = 'https://github.com/TU_USUARIO/rescate-fresco.git'
+    BACKEND_DIR = 'project/backend'
+    FRONTEND_DIR = 'project/frontend'
+    }
     stages {
         stage('Clonar repositorio') {
             steps {
-                git branch: 'main', url: 'https://github.com/TU_USUARIO/rescate-fresco.git'
+                git branch: 'main', url: "${GITHUB_REPO}"
             }
         }
-        stage('Ejecutar tests Backend') {
+        stage('Install Dependencies') {
             steps {
-                dir('project/backend') {
-                    sh 'npm test'
+                parallel(
+                    'Install Backend Dependencies': {
+                        dir("${BACKEND_DIR}") {
+                            sh 'npm install'
+                        }
+                    },
+                    'Install Frontend Dependencies ': {
+                        dir("${FRONTEND_DIR}") {
+                            sh 'npm install'
+                        }
+                    }
+                )
+            }
+        }
+        stage('Testing Backend') {
+            steps {
+                dir("${BACKEND_DIR}") {
+                    sh 'npm test . --watchAll=false'
                 }
             }
         }
-        stage('Ejecutar tests Frontend') {
+        stage('Testing Frontend') {
             steps {
-                dir('project/frontend') {
-                    sh 'npm test'
+                dir("${FRONTEND_DIR}") {
+                    sh 'npm test . --watchAll=false'
                 }
             }
         }
