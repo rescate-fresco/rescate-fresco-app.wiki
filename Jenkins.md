@@ -49,7 +49,7 @@ pipeline {
 ```bash
 pipeline {
     agent any
-    enviroment {
+    environment {
         GITHUB_REPO = 'https://github.com/TU_USUARIO/rescate-fresco.git'
         BACKEND_DIR = 'project/backend'
         FRONTEND_DIR = 'project/frontend'
