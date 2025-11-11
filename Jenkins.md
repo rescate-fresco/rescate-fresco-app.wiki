@@ -50,7 +50,7 @@ pipeline {
 pipeline {
     agent any
     environment {
-        GITHUB_REPO = 'https://github.com/TU_USUARIO/rescate-fresco.git'
+        GITHUB_REPO = 'https://github.com/rescate-fresco/rescate-fresco-app.git'
         BACKEND_DIR = 'project/backend'
         FRONTEND_DIR = 'project/frontend'
         BRANCH_NAME = 'main'
