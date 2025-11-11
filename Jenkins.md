@@ -80,14 +80,14 @@ pipeline {
         stage('Tests Backend') {
             steps {
                 dir("${BACKEND_DIR}") {
-                    sh 'npm test || echo "No hay tests configurados aún'
+                    sh 'npm test || echo "No hay tests configurados aún"'
                 }
             }
         }
         stage('Tests Frontend') {
             steps {
                 dir("${FRONTEND_DIR}") {
-                    sh 'npm test || echo "No hay tests configurados aún'
+                    sh 'npm test || echo "No hay tests configurados aún"'
                 }
             }
         }
