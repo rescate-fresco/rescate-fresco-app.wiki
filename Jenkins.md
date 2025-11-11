@@ -1,8 +1,26 @@
-Primero se creó el servidor EC2 en aws
+## Configuración del entorno para Jenkins en AWS
 
-Se instaló PuTTY para gestionar Jenkins
+1. Creación del servidor EC2
 
-Se instaló en el docker npm y Node.js
+* Se creó una instancia EC2 en AWS para alojar Jenkins.
+* Configuraciones básicas:
+  * Sistema operativo: Ubuntu
+  * Security Group: puerto 22 abierto para SSH.
+
+2. Instalación de PuTTY
+
+* Se instaló PuTTY en la máquina local para conectarse al servidor EC2 mediante SSH.
+* Se configuró con la clave privada (.pem) correspondiente a la instancia.
+
+3. Instalación de Node.js y npm en Docker
+
+* Jenkins se ejecuta dentro de un contenedor Docker.
+* Dentro del contenedor se instalaron:
+```bash
+apt update
+apt install -y nodejs npm
+```
+* Esto permite ejecutar comandos npm install para gestionar dependencias de los proyectos.
 
 ## Pipeline de prueba conexión con slack:
 ```bash
@@ -66,8 +84,4 @@ pipeline {
     }
 }
 
-```
-
-## Pipeline de prueba instalar dependencias:
-```bash
 ```
