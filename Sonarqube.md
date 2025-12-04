@@ -41,6 +41,37 @@ sonar.exclusions=**/node_modules/**, **/*.test.js, **/build/**, **/dist/**, **/*
 # Nota: Se eliminaron referencias a reportes de test (Cypress/Jest) para evitar errores de ruta en Windows.
 ```
 
+## 4. Ejecución del Análisis ⚡
+
+Una vez configurado el archivo `sonar-project.properties`, ejecutar el siguiente comando en la terminal (ubicada en la raíz del proyecto):
+
+```bash
+sonar-scanner
+```
+
+**Lo que sucederá:**
+1.  El scanner detectará los lenguajes del proyecto (JS, TS, CSS, HTML).
+2.  Ignorará las carpetas excluidas en la configuración (como `node_modules` o `build`).
+3.  Procesará el código y enviará el reporte al servidor local.
+
+Si la ejecución es correcta, la terminal mostrará al final:
+> `INFO: EXECUTION SUCCESS`
+
+## 5. Resultados de la Ejecución 📊
+
+Para visualizar e interpretar el análisis:
+
+1.  **Acceder al Dashboard:**
+    * Abrir navegador en: [http://localhost:9000](http://localhost:9000)
+    * Entrar al proyecto **Rescate Fresco App**.
+
+2.  **Métricas a revisar:**
+    * 🐞 **Bugs:** Errores de lógica que pueden causar fallos en producción. *(Prioridad Alta)*
+    * 🔓 **Vulnerabilities:** Brechas de seguridad o riesgos potenciales.
+    * 💩 **Code Smells:** Código confuso, complejo o difícil de mantener.
+    * 📉 **Duplications:** Bloques de código repetidos que deberían refactorizarse.
+
+
 # Resultados
 
 <img width="500" height="475" alt="image" src="https://github.com/user-attachments/assets/9dd25417-f02c-4912-bf55-f254f1119298" />
