@@ -76,8 +76,6 @@ Para visualizar e interpretar el análisis:
 
 <img width="500" height="89" alt="image" src="https://github.com/user-attachments/assets/8567179a-b79f-432a-8f8e-71868a292eb4" />
 
-¡Excelente! Tener este dashboard en verde (o casi verde) es una satisfacción enorme. Aquí tienes el diagnóstico de tu paciente "Rescate Fresco":
-
 🩺 Diagnóstico General: Estable, pero con riesgo de fallos
 Tienes muy buenas noticias en seguridad y limpieza, pero hay un foco rojo importante en la estabilidad (Reliability).
 
