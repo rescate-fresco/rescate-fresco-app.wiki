@@ -20,4 +20,4 @@ Benvenid@ a rescate-fresco-app wiki!
 
 🧪 [Jenkins](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Jenkins) → pipelines creadas.
 
-🔎 [Sonarqube](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Sonarqube)
+🔎 [Sonarqube](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Sonarqube) → como ejecutar pruebas y los resultados obtenidos.
