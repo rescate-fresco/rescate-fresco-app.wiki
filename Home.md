@@ -24,4 +24,4 @@ Benvenid@ a rescate-fresco-app wiki!
 
 Configuraciones:
 
-🛡️ [reCaptcha V3]
+🛡️ [reCAPTCHA V3](https://github.com/rescate-fresco/rescate-fresco-app/wiki/reCAPTCHA-V3) → configurar reCAPTCHA para el proyecto
