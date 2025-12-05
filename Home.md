@@ -19,3 +19,5 @@ Benvenid@ a rescate-fresco-app wiki!
 💼 [Jira](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Jira) → avances por sprint (línea de tiempo).
 
 🧪 [Jenkins](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Jenkins) → pipelines creadas.
+
+🔎 [Sonarqube](https://github.com/rescate-fresco/rescate-fresco-app/wiki/Sonarqube)
