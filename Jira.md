@@ -20,4 +20,4 @@
 
 # Término Sprint 3 (04/12/2025)
 
-<img width="1427" height="817" alt="image" src="https://github.com/user-attachments/assets/65b96b32-8db9-4eeb-9ea4-467855d11bac" />
+<img width="900" height="350" alt="image" src="https://github.com/user-attachments/assets/65b96b32-8db9-4eeb-9ea4-467855d11bac" />
