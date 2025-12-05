@@ -132,4 +132,59 @@ La suite de pruebas para el endpoint de **Login** (`/api/auth/login`) se enfocó
 * ✅ Soporta caracteres unicode en las contraseñas.
 
 ---
+## Reporte de pruebas de Crear Tienda a API
+
+* **Total de Pruebas Ejecutadas:** 25
+* **✅ Pasaron:** 18
+* **❌ Fallaron:** 7
+* **Reporte Detallado:** Puedes ver el informe en `report_2.html`.
+
+### Objetivo y Detalles
+
+Las pruebas para el endpoint de **Crear Tienda** (`/api/auth/tiendas`) fueron diseñadas para verificar la capacidad del sistema para manejar correctamente la creación de nuevas tiendas. El objetivo era validar tanto el flujo exitoso de creación como la capacidad del backend para rechazar datos inválidos o incompletos. Se cubrieron escenarios de validación de campos obligatorios, validación de formatos de datos (horarios, teléfono), manejo de límites de caracteres, y pruebas de seguridad.
+
+* **Total:** 25 pruebas
+* **Resultados:** 18 ✅ PASSED, 7 ❌ FAILED
+
+### Puntos Positivos
+* ✅ Validación robusta de campos obligatorios
+* ✅ Rechazo consistente de horarios inválidos
+* ✅ Protección contra valores negativos e inválidos en ID usuario
+* ✅ Validación de longitud mínima en teléfono
+* ✅ Soporte para caracteres especiales en campos de texto
+* ✅ La descripción es correctamente opcional
+* ✅ Respuestas coherentes con estándares HTTP
+
+### Áreas de Mejora
+* ⚠️ Inconsistencia en manejo de caracteres especiales (no hay criterio claro)
+* ⚠️ Falta claridad en límites máximos de caracteres
+* ⚠️ Posible falta de validación en ciertos casos edge
+
+---
+## Reporte de pruebas de Crear Producto/Lote a API
+
+* **Total de Pruebas Ejecutadas:** 30
+* **✅ Pasaron:** 22
+* **❌ Fallaron:** 8
+* **Reporte Detallado:** Puedes ver el informe en `report_3.html`.
+
+### Objetivo y Detalles
+
+Las pruebas para el endpoint de **Crear Lote/Producto** (`/api/lotes`) fueron diseñadas para validar la robustez del sistema en la creación de productos con manejo de archivos multipart. El objetivo era confirmar el flujo exitoso de creación, la validación de datos numéricos (precios, pesos), fechas, ventanas de retiro, manejo de imágenes, autenticación basada en tokens, y casos extremos de datos.
+
+* **Total:** 30 pruebas
+* **Resultados:** 22 ✅ PASSED, 8 ❌ FAILED
+
+### Puntos Positivos
+* ✅ Acepta correctamente pesos decimales y extremos (0.1 - 1000 kg)
+* ✅ Valida correctamente precios negativos en algunos casos
+* ✅ Valida correctamente pesos negativos y cero
+* ✅ Rechaza fechas de vencimiento en el pasado
+* ✅ Valida correctamente ventanas de retiro inválidas
+* ✅ Soporta múltiples imágenes por lote
+* ✅ Soporta imágenes de diferentes tamaños
+* ✅ Requiere y valida autenticación por token
+* ✅ Soporta múltiples categorías nuevas
+* ✅ Genera ID de lote correctamente
+
 
